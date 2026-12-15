@@ -156,7 +156,7 @@ fn lid_close_info(l: LidClose) -> &'static str {
         }
         LidClose::SystemDefault => {
             "Whether closing the lid suspends is left to the system, e.g. HandleLidSwitch in \
-             /etc/systemd/logind.conf."
+             logind.conf."
         }
     }
 }

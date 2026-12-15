@@ -2,6 +2,7 @@
 name = "rsds-wayland"
 version = "0.1.0"
 edition = "2024"
+rust-version.workspace = true
 
 [dependencies]
 rsds-core = { version = "0.1.0", path = "../rsds-core" }
